@@ -122,6 +122,49 @@ _Accepting Risk_
 **Contingency Plan**
 
 ![image](https://user-images.githubusercontent.com/71062682/98067014-9001e080-1e93-11eb-99ce-446e2c4c561a.png)
+
 # Assumptions
+
+• The user has computer or laptop to run the game. 
+
+• The game can raise excitement of user with trilling graphics and sound. 
+
+• The game is able to release stress. 
+
+• The game requires coordination of left and right hand from user. 
+
 # Software development process
+
+The team follows Software Development Lifecycle (SDLC) in building the product. Since it is the improvement for existing product, the team first analyze the incompleteness of the current game. Secondly, based on the analysis, the team have discussion for additional feature to be added so the game is more logical. Thirdly, the implementation of code is applied, and the work is distributed among all teammates. Then, testing is run at devices of all team members to ensure that the product able to run in various hardware smoothly before the marketing of product. 
+
+# Other project details
+**Team makeup /Resourcing plan**
+
+Resource planning is a process to allocate task among human and non-human resources in order to maximize the efficiency. It also helps in customizing the frame for each part of the project at earlier stage in a systematic way. Thus, everyone in the team is accountable to each other and clear to own responsibilities throughout the process.  
+
+To visualize the project pipeline scheduled in resourcing plan, the team use Grant chart as a tool. Implementation of grant chart is stated in the release plan section above. In grant chart, there will be tasks and period of implementing them. 
+
+**Budget constraints**
+
+A budget constraint is a boundary of the possibilities that a consumer can afford the prices of product by calculating his individual income. The maximum spending of a consumer on a certain product can be calculated through budget line. To specify, the budget line is a visual tool to check the quantity that a consumer can buy with a ratio among the two products stated.  
+
+In this example, Joe (consumer) has $90 to spend on gaming product where he is interested in shooting game and sports game. The cost of shooting game is $15, and sports game is $30. If he spends solely on shooting game, he can get a maximum of 6 of them. If he spends solely on sports game, he can get a maximum of 3 of them. If he buys a sport game, he is able to purchase 4 more shooting game. The Budget Line graph of this example is stated below. 
+
+**Communication plans** 
+
+Communication plan is a planning for communication methods among the team. The team has two common communication which is WhatsApp accountability and Slack meeting. WhatsApp accountability does not have a regular communication, but it is the platform to deliver all the common message and for team members to take accountable for others where needed. Meanwhile, Slack meeting occurs once a week to have reflection on past progress and planning of subsequent tasks. 
+
+**Escalation procedures** 
+
+Escalation procedure is a chain of instruction on ways to solve different problems that occur. The type of procedure can divide into two, the internal and external escalation. Internal escalation is to solve problem among the team. When a member found a problem, he should raise it to WhatsApp group to notify everyone. Then, the person in charge of the problem part tries to fix the bugs. Else, he can seek for help from the team.  
+
+For external escalation, if there is a call from customer about the issue of the product, the team member who answer the call sort the severity of the problem. 1 is the least severe and 5 is most severe. Then, insert into a tracking list and reply the customer an estimated period to solve his concern. Then, the issue is raised in the team and the internal escalation starts.  
+
+**Governance strategy** 
+
+The governance structure in the team is that there is a person in charge of the overview. However, all team members have equal opportunities in raising concerns, selecting tasks and others through team communication. The strategy applied in the team is that everyone has share accountability of each other's where the teams solve and discuss everything together. When there is conflict in opinion, each member is eligible to share thoughts to convince others until a common understanding meets. 
+
 # References
+CBC News, 2020, U of S research finds video games can relieve stress, improve mental health, CBC News, viewed on 1 November 2020, < https://www.cbc.ca/news/canada/saskatoon/u-of-s-research-finds-video-games-can-relieve-stress-improve-mental-health-1.5563824#:~:text=Mandryk%27s%20latest%20research%20shows%20video,%2Dbeing%2C%22%20Mandryk%20said. >  
+
+Wilson C, 2020, How to Design a Web Application: Software Architecture 101, Educative, viewed on 1 November 2020, < https://www.educative.io/blog/how-to-design-a-web-application-software-architecture-101 > 
