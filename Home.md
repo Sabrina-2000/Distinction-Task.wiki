@@ -5,7 +5,7 @@ Team members:   
 4. Bryan Austyn Ichsan (101229576)
 
 # Project Vision Board
-![Week 7 task -TheProductVisionBoard (1)](https://user-images.githubusercontent.com/71062682/98068870-5089c300-1e98-11eb-85a9-13d77cb4f56d.jpg)
+![Week 7 task -TheProductVisionBoard (1)](https://user-images.githubusercontent.com/71062682/98069278-546a1500-1e99-11eb-9419-4e12cb05b577.jpg)
 
 # Executive Summary
 The game proposed is named as “Zombie Killer”. The main problem that faced is there are without an interesting 2D zombie shooting game on the market. The main focus of our project is to produce an interesting and fun that will be small in program size and great in content. The purpose of this game is to kill the zombies on the map to get a higher score in the end. Guns will be provided for player to shoot the zombies. Several type of guns will be spawned on the map randomly.  Different type of guns will have different damage and shooting style. Next, medical kits and ammo for gun will be spawned on the map randomly. Medical kit could restore the health of the player and ammo is to reload the gun. Besides that, different characters will be able to select at the start of the game. Different characters will have its own special style and different attributes. Player can select the character based on their preference. Other than that, a zombie boss will be spawned at a certain of time to increase the difficulty of the game. It contains a longer health bar and greater damage. Player able to record the score at the end of the game and view it with the scoreboard option. In conclusion, this game will be generating a fun zombie game with various features. 
