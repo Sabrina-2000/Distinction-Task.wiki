@@ -150,6 +150,8 @@ A budget constraint is a boundary of the possibilities that a consumer can affor
 
 In this example, Joe (consumer) has $90 to spend on gaming product where he is interested in shooting game and sports game. The cost of shooting game is $15, and sports game is $30. If he spends solely on shooting game, he can get a maximum of 6 of them. If he spends solely on sports game, he can get a maximum of 3 of them. If he buys a sport game, he is able to purchase 4 more shooting game. The Budget Line graph of this example is stated below. 
 
+![budgetline](https://user-images.githubusercontent.com/34600547/98074241-f7745c00-1ea4-11eb-8ba4-0ac7fa563177.png)
+
 **Communication plans** 
 
 Communication plan is a planning for communication methods among the team. The team has two common communication which is WhatsApp accountability and Slack meeting. WhatsApp accountability does not have a regular communication, but it is the platform to deliver all the common message and for team members to take accountable for others where needed. Meanwhile, Slack meeting occurs once a week to have reflection on past progress and planning of subsequent tasks. 
