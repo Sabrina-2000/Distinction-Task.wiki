@@ -5,7 +5,7 @@ Team members:   
 4. Bryan Austyn Ichsan (101229576)
 
 # Project Vision Board
-![Week 7 task -TheProductVisionBoard (1)](https://user-images.githubusercontent.com/71062682/98068575-634fc800-1e97-11eb-91ec-61bdf3a640c3.jpg)
+![Week 7 task -TheProductVisionBoard (1)](https://user-images.githubusercontent.com/71062682/98068870-5089c300-1e98-11eb-85a9-13d77cb4f56d.jpg)
 
 # Executive Summary
 # Problem
