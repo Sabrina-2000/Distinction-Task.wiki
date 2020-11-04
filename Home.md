@@ -11,6 +11,8 @@ Team members:   
 # Cost Estimation & Funding Strategy
 The estimated cost of the project is calculated using Game Development Cost Calculator
 
+![image](https://user-images.githubusercontent.com/71062682/98067113-cccdd780-1e93-11eb-85e9-b8effc2e8378.png)
+
 **Funding Approach**
 
 The team will seek for funding through Shawn Beck company. It is because Shawn Beck is a PC, Mac, Linux, Steam, PS4 & PS Vita game developer. The organization also organizes game jams and coordinates meet-ups with developers to support the gaming industry. If the team finds such company to fund this project, the feasibility would be very high as Shawn Beck company has been around for many years which indicates that it is sustainable.
