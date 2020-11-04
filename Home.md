@@ -11,6 +11,40 @@ Team members:   
 # Problem
 # Initial Architecture
 # Scope/Initial Requirements
+Software requirements are the features and services that a software system should provide to the user. The software requirement consists of functional and non-functional requirements. Functional requirements are for defining the function along with the functionality which the system should provide while non-functional requirements are the requirements which are related to the software performance.
+
+**Functional Requirements**
+
+Initial requirements:
+*The player should be able to shoot the zombie using the gun
+* The killing score should increase by 1 every time the player kills a zombie
+* The player should have a health bar and it should decrease every time the zombie hit the player. 
+* The player should be able to move up, down, left, right using the keyboard key input
+* The game should display the status of the ammo amount, the current health bar, and the killing score on the screen
+* The zombies should respawn at random spot and walking toward the player. No overlapping with other objects
+* The player has a limited ammo of bullet to shoot
+* The ammo object should respawn randomly at a certain interval of time and if the player picks it up then it will increase the player’s ammo. No overlapping with other objects
+* The health bar should be in green color by default. If the health bar is less than 20 then change the color to red and if it hits 0 then end the game
+
+Additional requirements from the product owner:
+* The game should provide medic kit to increase the player’s health and it should respawn at random spot in a certain time interval. No overlapping with other objects
+* The game should provide different guns which respawn at random spot in a certain time interval. The new gun should change the current gun. No overlapping with other objects.
+* The game should provide shield which respawn at random spot in a certain time interval. The shield should protect the player from the zombies for a certain duration. No overlapping with other objects.
+* The game should provide grenade which respawn at random spot in a certain time interval. Every time the player picks it up then the number of grenades in the player’s inventory increased. No overlapping with other objects.
+* At the start of the game, the user should be able to choose a character to use from 2 different characters
+* The game should display the list of scores at the end of the game
+* The game should display the status of gun which the player used currently on the screen.
+* The game should display the status of the number of the grenades in the inventory on the screen.
+
+**Non-Functional Requirements**
+* The interface of the game should be clean and attractive to the user
+
+
+The use case diagram is suitable for depicting the high-level overview of the game system and the functionality lies within the system. Here is the use case diagram for the game.
+
+![image](https://user-images.githubusercontent.com/71063370/98068461-afe2d580-1e8e-11eb-8b08-39bf8033ecff.jpg)
+
+
 # Cost Estimation & Funding Strategy
 The estimated cost of the project is calculated using Game Development Cost Calculator
 
@@ -22,6 +56,11 @@ The team will seek for funding through Shawn Beck company. It is because Shawn B
 
 
 # Release Plan
+This is the Gantt chart for scheduling the whole project of implementing this game. Since this is not a game that we will code from scratch because the initial code is already provided, thus we will only need to implement the additional features from the product owner.
+
+<img width="927" alt="gantt chart" src="https://user-images.githubusercontent.com/71063370/98068635-38617600-1e8f-11eb-9879-2b8cb9bd7c56.png">
+
+
 # Risks
 **Financial Risk**
 
