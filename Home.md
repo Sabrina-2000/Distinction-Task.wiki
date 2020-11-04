@@ -64,6 +64,7 @@ _Accepting Risk_
 
 **Contingency Plan**
 
+![image](https://user-images.githubusercontent.com/71062682/98067014-9001e080-1e93-11eb-99ce-446e2c4c561a.png)
 # Assumptions
 # Software development process
 # References
