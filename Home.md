@@ -4,6 +4,9 @@ Team members:   
 3. Chin Jing Jie (101219357)
 4. Bryan Austyn Ichsan (101229576)
 
+# Project Vision Board
+![Week 7 task -TheProductVisionBoard (1)](https://user-images.githubusercontent.com/71062682/98068575-634fc800-1e97-11eb-91ec-61bdf3a640c3.jpg)
+
 # Executive Summary
 # Problem
 # Initial Architecture
